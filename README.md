@@ -1,6 +1,6 @@
-Movie-Performance-Trends-Analysis
 DESCRIPTION
 
+Movie-Performance-Trends-Analysis
 
 Project Overview
 This project focuses on analyzing movie performance and trends using Microsoft Excel and Power BI. It explores financial metrics, audience ratings, popularity, and movie characteristics to better understand patterns in the movie dataset.
